@@ -25,7 +25,7 @@ android_robolectric_test {
     java_resource_dirs: ["config"],
     instrumentation_for: "QuickAccessWallet",
     static_libs: [
-        "SystemUIPluginLib",
+        "SystemUIPluginNoComposeLib",
         "android-support-annotations",
         "androidx.test.core",
         "androidx.test.runner",
